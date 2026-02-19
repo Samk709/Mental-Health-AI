@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Large model/results files
+results/
+*.bin
+*.pt
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
